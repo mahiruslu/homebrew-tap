@@ -1,6 +1,6 @@
 cask "speakeasy" do
-  version "0.1.0"
-  sha256 "daa93e3b9e210ae8449e43101fa93c37f3361af33d3d21ba6b4b51d30e7a51a8"
+  version "0.1.1"
+  sha256 "eb028f6f7bce147f3cd7e60e5e6371d75e7b4c5b9c1dfec34a45ba42db959bc2"
 
   url "https://github.com/mahiruslu/speakeasy/releases/download/v#{version}/Speakeasy.zip"
   name "Speakeasy"
