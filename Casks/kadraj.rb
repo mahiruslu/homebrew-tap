@@ -1,6 +1,6 @@
 cask "kadraj" do
-  version "1.0.1"
-  sha256 "7bba370f15809bac76a5b2a9067e6b409ca377151d827f58bc37f7da3c554511"
+  version "1.0.2"
+  sha256 "c73ea546f30b3ba3ef3c6049be8f90b04e28f78c62daec235d1213f0e3ab0514"
 
   url "https://github.com/mahiruslu/kadraj/releases/download/v#{version}/Kadraj.zip"
   name "Kadraj"
