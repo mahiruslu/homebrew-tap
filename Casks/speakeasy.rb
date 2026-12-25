@@ -1,6 +1,6 @@
 cask "speakeasy" do
-  version "0.2.0"
-  sha256 "4e74554c3340acbbbb4acdfc296d749ee923fda88ea3ba75fcd6526bc1ad60ac"
+  version "0.3.0"
+  sha256 "b670b7b5ea6e42e2d750d9699ef1bce0266ac00d8190ab911f6d9fe4e006e0dd"
 
   url "https://github.com/mahiruslu/speakeasy/releases/download/v#{version}/Speakeasy.zip"
   name "Speakeasy"
@@ -12,6 +12,7 @@ cask "speakeasy" do
     strategy :github_latest
   end
 
+  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "Speakeasy.app"
@@ -19,7 +20,7 @@ cask "speakeasy" do
   uninstall quit: "io.github.mahiruslu.speakeasy"
 
   zap trash: [
-    "~/Library/Application Support/Speakeasy",
+    "~/Library/Application Support/Dictation",
     "~/Library/Caches/io.github.mahiruslu.speakeasy",
     "~/Library/Preferences/io.github.mahiruslu.speakeasy.plist",
   ]
